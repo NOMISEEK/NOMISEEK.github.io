@@ -239,6 +239,7 @@ footer{text-align:center;margin-top:18px;font-size:12px;color:var(--muted);line-
   <footer>
     联网时请注意是否已和GITHUB同步<br>
     本页面云储存由GitHub Pages仓库提供。
+    工程二课
   </footer>
 </div>
 
@@ -271,7 +272,7 @@ footer{text-align:center;margin-top:18px;font-size:12px;color:var(--muted);line-
         <button class="btn primary" id="btnDownloadDeploy">📦 生成部署版网页</button>
       </div>
       <div class="tiny">
-        <b>管理员一次性配置步骤：</b><br>
+        <b>（备忘）管理员一次性配置步骤：</b><br>
         1) 在 GitHub 新建一个仓库（公开或私有都可以）；<br>
         2) GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → 选择该仓库 → Repository permissions 里把 <b>Contents 设为 Read and write</b> → 生成 Token；<br>
         3) 把用户名、仓库名、Token 填到上面；<br>
@@ -325,7 +326,7 @@ footer{text-align:center;margin-top:18px;font-size:12px;color:var(--muted);line-
 <div class="modal" id="tokenModal">
   <div class="modal-box" style="max-width:440px">
     <h2>🔑 输入访问密钥</h2>
-    <div class="sub">管理员已把访问密钥单独发给你。粘贴到下面即可连接共享编码库，只需输入一次，本机浏览器会记住，不会上传到任何地方。</div>
+    <div class="sub">管理员已把访问密钥单独发给你。粘贴到下面即可连接共享编码库。未持有密钥人员请向工程二课咨询提供。</div>
     <input id="tokenInput" type="password" placeholder="粘贴访问密钥（github_pat_ 或 ghp_ 开头）" autocomplete="off" style="width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:#f8fafc;font-family:inherit;outline:none">
     <div class="modal-actions">
       <button class="btn primary" id="btnTokenConnect" style="width:100%">连接</button>
